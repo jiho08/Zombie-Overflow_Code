@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbf187e35384144883fcb497a932f80, type: 3}
+  m_Name: TestHotdog
+  m_EditorClassIdentifier: 
+  playerType: 0
+  gunData: {fileID: 11400000, guid: c8f0f9b67469cc4469c5015d881ea8a0, type: 2}
+  showDownData: {fileID: 11400000, guid: 446ab29d9a52feb4baf32aeec221b84b, type: 2}
+  characterStatData:
+  - stat: {fileID: 11400000, guid: 6e045b8ba5894024ebe34e40dcecfde2, type: 2}
+    baseValue: 5
+  - stat: {fileID: 11400000, guid: 69963d8a02057924f8ad0eec0f8a3574, type: 2}
+    baseValue: 6
+  - stat: {fileID: 11400000, guid: 044ab14e77fc42a4f8444d5f61061089, type: 2}
+    baseValue: 8

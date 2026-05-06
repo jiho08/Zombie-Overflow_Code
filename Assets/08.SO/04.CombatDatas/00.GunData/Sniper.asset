@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44ba66e824bc4175a843a484c79cc1ff, type: 3}
+  m_Name: Sniper
+  m_EditorClassIdentifier: 
+  gunSprite: {fileID: 21300000, guid: 6e885f5bdb09c8e4e859eb914c570382, type: 3}
+  bulletUI: {fileID: 1957202172081322982, guid: 3ba79323bc34ced4b924255acb09ed6e, type: 3}
+  maxAmmo: 7
+  bulletSpeedMultiplier: 1.25
+  multiBullet: 0
+  bulletCount: 3
+  bulletSpreadAngle: 10
+  shootSound: {fileID: 11400000, guid: f672e68726096d44e9c5d3b2552ceb37, type: 2}
+  reloadSound: {fileID: 11400000, guid: 16095762f85439b4ca16c7775ff1e847, type: 2}
+  emptySound: {fileID: 11400000, guid: 47a42bf6074f35b40a1cf323b451a5be, type: 2}

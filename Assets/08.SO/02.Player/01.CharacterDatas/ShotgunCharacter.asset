@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbf187e35384144883fcb497a932f80, type: 3}
+  m_Name: ShotgunCharacter
+  m_EditorClassIdentifier: 
+  playerType: 2
+  characterName: "\uC0B0\uD0C4\uBCD1"
+  characterRenderTexture: {fileID: 8400000, guid: abd7172a02cc8d84fb0b7c663bbc01bc, type: 2}
+  gunData: {fileID: 11400000, guid: 2b10508fadbb83949a71772c80d5e98f, type: 2}
+  showDownData: {fileID: 11400000, guid: dd721d80207c35849a0f63eccdd560c5, type: 2}
+  deadSound: {fileID: 11400000, guid: 394c89f9f398c784c9f0256c7cac68e5, type: 2}
+  characterStatData:
+  - stat: {fileID: 11400000, guid: 6e045b8ba5894024ebe34e40dcecfde2, type: 2}
+    baseValue: 5
+  - stat: {fileID: 11400000, guid: 69963d8a02057924f8ad0eec0f8a3574, type: 2}
+    baseValue: 7
+  - stat: {fileID: 11400000, guid: 044ab14e77fc42a4f8444d5f61061089, type: 2}
+    baseValue: 7

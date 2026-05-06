@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbf187e35384144883fcb497a932f80, type: 3}
+  m_Name: SniperCharacter
+  m_EditorClassIdentifier: 
+  playerType: 3
+  characterName: "\uC800\uACA9\uC218"
+  characterRenderTexture: {fileID: 8400000, guid: 3ec292a535b630c4f927199e102b5997, type: 2}
+  gunData: {fileID: 11400000, guid: 59740db7c2a348b4c819d27934139e81, type: 2}
+  showDownData: {fileID: 11400000, guid: d28e08427dd09114f8d74022b17ca627, type: 2}
+  deadSound: {fileID: 11400000, guid: 233f5738a699285488293cc9c74d7baf, type: 2}
+  characterStatData:
+  - stat: {fileID: 11400000, guid: 6e045b8ba5894024ebe34e40dcecfde2, type: 2}
+    baseValue: 5
+  - stat: {fileID: 11400000, guid: 69963d8a02057924f8ad0eec0f8a3574, type: 2}
+    baseValue: 6
+  - stat: {fileID: 11400000, guid: 044ab14e77fc42a4f8444d5f61061089, type: 2}
+    baseValue: 10

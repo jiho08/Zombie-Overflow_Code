@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebcd2b4c79e942fd8e0508756eddc576, type: 3}
+  m_Name: SkillSound
+  m_EditorClassIdentifier: 
+  audioClips:
+  - {fileID: 8300000, guid: f1172eedd3c02bf4fbbf51b299732788, type: 3}
+  - {fileID: 8300000, guid: f913a4c624b930d4fab20bdc85c99d78, type: 3}
+  - {fileID: 8300000, guid: 1d7ade32beb08ba49bf2ff8f900e24e1, type: 3}
+  - {fileID: 8300000, guid: a9b63f511e541134baf72daa28e28ea6, type: 3}
+  - {fileID: 8300000, guid: 3d11c9c1ee25032419cc8da210febab2, type: 3}
+  - {fileID: 8300000, guid: f8f4c525aa0a46841afaa46c69193604, type: 3}
+  - {fileID: 8300000, guid: 3f58c52026e150c48930a6578e51940b, type: 3}
+  - {fileID: 8300000, guid: 89f333edd2ca86540bde7e1c342dedfc, type: 3}
+  - {fileID: 8300000, guid: d71cbc0f638b50c48ba2248b079ae2e6, type: 3}
+  soundType: 1
+  volume: 0.75
+  loop: 0
+  persist: 0

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfbf187e35384144883fcb497a932f80, type: 3}
+  m_Name: RevolverCharacter
+  m_EditorClassIdentifier: 
+  playerType: 1
+  characterName: "\uAD8C\uCD1D\uBCD1"
+  characterRenderTexture: {fileID: 8400000, guid: 6e53a1ee4f9db52458cba302e7ecc7c6, type: 2}
+  gunData: {fileID: 11400000, guid: d18ca6142cc44f945b35655415e5f437, type: 2}
+  showDownData: {fileID: 11400000, guid: 446ab29d9a52feb4baf32aeec221b84b, type: 2}
+  deadSound: {fileID: 11400000, guid: b06864e952a197c49809c61b32ce9216, type: 2}
+  characterStatData:
+  - stat: {fileID: 11400000, guid: 6e045b8ba5894024ebe34e40dcecfde2, type: 2}
+    baseValue: 6
+  - stat: {fileID: 11400000, guid: 69963d8a02057924f8ad0eec0f8a3574, type: 2}
+    baseValue: 6
+  - stat: {fileID: 11400000, guid: 044ab14e77fc42a4f8444d5f61061089, type: 2}
+    baseValue: 8
